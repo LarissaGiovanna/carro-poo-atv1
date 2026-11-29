@@ -41,4 +41,8 @@ public class SeguradoPessoa extends Segurado{
     public boolean isEmpresa() {
         return false;
     }
+
+    public String getIdUnico() {
+        return getCpf();
+    }
 }

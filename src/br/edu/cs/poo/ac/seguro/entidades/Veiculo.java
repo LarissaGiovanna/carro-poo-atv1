@@ -16,4 +16,8 @@ public class Veiculo implements Serializable {
     private Segurado proprietario;
     @Getter @Setter
     private CategoriaVeiculo categoria;
+
+    public String getIdUnico(){
+        return getPlaca();
+    }
 }

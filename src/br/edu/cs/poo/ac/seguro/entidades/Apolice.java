@@ -25,4 +25,8 @@ public class Apolice implements Serializable {
         this.valorMaximoSegurado = valorMaximoSegurado;
     }
 
+    public String getIdUnico(){
+        return getNumero();
+    }
+
 }

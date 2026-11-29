@@ -51,4 +51,8 @@ public class SeguradoEmpresa extends Segurado{
     public boolean isEmpresa() {
         return true;
     }
+
+    public String getIdUnico() {
+        return getCnpj();
+    }
 }

@@ -4,7 +4,7 @@ import java.io.Serializable;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
-public abstract class Segurado implements Serializable {
+public abstract class Segurado implements Registro {
     private static final long serialVersionUID = 1L;
     private String nome;
     private Endereco endereco;
@@ -61,4 +61,6 @@ public abstract class Segurado implements Serializable {
     }
 
     public abstract boolean isEmpresa();
+
+    public abstract String getIdUnico();
 }

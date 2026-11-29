@@ -33,4 +33,8 @@ public class Sinistro implements Serializable {
         this.valorSinistro = valorSinistro;
         this.tipo = tipo;
     }
+
+    public String getIdUnico() {
+        return getNumero();
+    }
 }

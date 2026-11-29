@@ -36,4 +36,9 @@ public class SeguradoPessoa extends Segurado{
     public void setDataNascimento(LocalDate dataAbertura) {
         setDataCriacao(dataAbertura);
     }
+
+    @Override
+    public boolean isEmpresa() {
+        return false;
+    }
 }

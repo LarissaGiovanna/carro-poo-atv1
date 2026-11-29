@@ -13,9 +13,7 @@ public class Veiculo implements Serializable {
     @Getter @Setter
     private int ano;
     @Getter @Setter
-    private SeguradoEmpresa proprietarioEmpresa;
-    @Getter @Setter
-    private SeguradoPessoa proprietarioPessoa;
+    private Segurado proprietario;
     @Getter @Setter
     private CategoriaVeiculo categoria;
 }

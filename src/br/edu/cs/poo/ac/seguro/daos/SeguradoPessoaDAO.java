@@ -6,12 +6,13 @@ import br.edu.cs.poo.ac.seguro.entidades.SeguradoPessoa;
 /*
  * As classes Segurado e SeguradoPessoa devem implementar Serializable.
  */
-public class SeguradoPessoaDAO extends DAOGenerico {
+public class SeguradoPessoaDAO extends SeguradoDAO {
 	public SeguradoPessoaDAO() {
 		cadastro = new CadastroObjetos(SeguradoPessoa.class);
 	}
-	public SeguradoPessoa buscar(String cpf) {
-		return (SeguradoPessoa)cadastro.buscar(cpf);
+	public SeguradoPessoa buscar(String numero) {
+
+		return (SeguradoPessoa)super.buscar(numero);
 	}
 	public boolean incluir(SeguradoPessoa segurado) {
 		if (buscar(segurado.getCpf()) != null) {
@@ -37,5 +38,9 @@ public class SeguradoPessoaDAO extends DAOGenerico {
 			return true;
 		}
 	}
-	
+
+	@Override
+	public Class getClasseEntidade() {
+		return SeguradoPessoa.class;
+	}
 }

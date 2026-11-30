@@ -2,10 +2,9 @@ package br.edu.cs.poo.ac.seguro.entidades;
 
 import lombok.Getter;
 import lombok.Setter;
-import java.io.Serializable;
 import java.math.BigDecimal;
 
-public class Apolice implements Serializable {
+public class Apolice implements Registro {
     private static final long serialVersionUID = 1L;
     @Getter @Setter
     private Veiculo veiculo;

@@ -18,7 +18,7 @@ public class TesteApoliceDAO extends TesteDAO {
 
     // Metodo auxiliar para criar uma Apolice de teste com numero definido
     private Apolice criarApolice(String numero) {
-        Veiculo veiculo = new Veiculo("XYZ5678", 2021, null, null, null);
+        Veiculo veiculo = new Veiculo("XYZ5678", 2021, null, null);
         Apolice apolice = new Apolice(veiculo, BigDecimal.valueOf(1000.0),
                 BigDecimal.valueOf(500.0), BigDecimal.valueOf(50000.0));
         apolice.setNumero(numero);

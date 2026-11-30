@@ -20,7 +20,7 @@ public class TesteSinistroDAO extends TesteDAO {
 
     // Método auxiliar para criar um Sinistro de teste com numero definido
     private Sinistro criarSinistro(String numero) {
-        Veiculo veiculo = new Veiculo("ABC1234", 2020, null, null, null);
+        Veiculo veiculo = new Veiculo("ABC1234", 2020, null, null);
         return new Sinistro(numero, veiculo, LocalDateTime.now(), LocalDateTime.now(),
                 "usuario", BigDecimal.valueOf(5000.0), TipoSinistro.COLISAO);
     }

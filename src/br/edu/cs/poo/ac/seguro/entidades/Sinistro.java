@@ -23,6 +23,10 @@ public class Sinistro implements Serializable {
     private BigDecimal valorSinistro;
     @Getter @Setter
     private TipoSinistro tipo;
+    @Getter @Setter
+    private int sequencial;
+    @Getter @Setter
+    private String numeroApolice;
 
     public Sinistro(String numero, Veiculo veiculo, LocalDateTime dataHoraSinistro, LocalDateTime dataHoraRegistro, String usuarioRegistro, BigDecimal valorSinistro, TipoSinistro tipo) {
         this.numero = numero;
